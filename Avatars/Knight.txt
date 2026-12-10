@@ -1,0 +1,5 @@
+Knight
+a powerful knight
+40
+35
+25
